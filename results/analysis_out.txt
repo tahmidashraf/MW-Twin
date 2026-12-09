@@ -1,0 +1,152 @@
+C:\Users\Asus\AppData\Roaming\Python\Python310\site-packages\scipy\stats\_wilcoxon.py:172: RuntimeWarning: invalid value encountered in scalar divide
+  z = (r_plus - mn) / se
+C:\Users\Asus\AppData\Roaming\Python\Python310\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\Asus\AppData\Roaming\Python\Python310\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\Asus\AppData\Roaming\Python\Python310\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\Asus\AppData\Roaming\Python\Python310\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\Asus\AppData\Roaming\Python\Python310\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+                                 0      1
+none|C0|tir                  91.17   9.39
+none|C1|tir                  91.16   9.44
+none|C2|tir                  91.28   9.24
+none|C3|tir                  91.22   9.23
+none|C4|tir                  91.05   9.64
+none|p_C4_C0|tir              0.88   0.88
+none|p_C4_C3|tir              0.24   0.24
+none|C0|tbr70                 0.55   1.96
+none|C1|tbr70                 0.56   2.00
+none|C2|tbr70                 0.45   1.83
+none|C3|tbr70                 0.47   1.92
+none|C4|tbr70                 0.52   2.09
+none|p_C4_C0|tbr70            0.50   0.50
+none|p_C4_C3|tbr70            0.18   0.18
+fab|C0|tir                   66.53  15.83
+fab|C1|tir                   66.35  15.93
+fab|C2|tir                   89.64  11.74
+fab|C3|tir                   89.86  11.45
+fab|C4|tir                   89.71  11.47
+fab|p_C4_C0|tir               0.00   0.00
+fab|p_C4_C3|tir               0.18   0.18
+fab|C0|tbr70                 32.80  16.19
+fab|C1|tbr70                 32.93  16.29
+fab|C2|tbr70                  1.60   6.74
+fab|C3|tbr70                  1.33   5.62
+fab|C4|tbr70                  1.32   5.48
+fab|p_C4_C0|tbr70             0.00   0.00
+fab|p_C4_C3|tbr70             0.72   0.72
+replay|C0|tir                93.27  10.54
+replay|C1|tir                93.56   8.28
+replay|C2|tir                89.64  11.74
+replay|C3|tir                89.86  11.45
+replay|C4|tir                89.71  11.47
+replay|p_C4_C0|tir            0.00   0.00
+replay|p_C4_C3|tir            0.18   0.18
+replay|C0|tbr70               5.00  10.38
+replay|C1|tbr70               4.00   7.11
+replay|C2|tbr70               1.60   6.74
+replay|C3|tbr70               1.33   5.62
+replay|C4|tbr70               1.32   5.48
+replay|p_C4_C0|tbr70          0.00   0.00
+replay|p_C4_C3|tbr70          0.72   0.72
+sybil|C0|tir                 91.45   8.64
+sybil|C1|tir                 71.21  16.62
+sybil|C2|tir                 91.22   9.34
+sybil|C3|tir                 91.44   9.19
+sybil|C4|tir                 91.16   9.65
+sybil|p_C4_C0|tir             0.50   0.50
+sybil|p_C4_C3|tir             0.02   0.02
+sybil|C0|tbr70                7.26   7.94
+sybil|C1|tbr70               25.21  19.77
+sybil|C2|tbr70                0.49   1.95
+sybil|C3|tbr70                0.46   1.87
+sybil|C4|tbr70                0.57   2.22
+sybil|p_C4_C0|tbr70           0.00   0.00
+sybil|p_C4_C3|tbr70           0.18   0.18
+insider_bias|C0|tir          95.94   6.58
+insider_bias|C1|tir          91.19   9.73
+insider_bias|C2|tir          95.89   6.59
+insider_bias|C3|tir          91.31   9.29
+insider_bias|C4|tir          91.23   9.53
+insider_bias|p_C4_C0|tir      0.00   0.00
+insider_bias|p_C4_C3|tir      0.14   0.14
+insider_bias|C0|tbr70         1.05   3.00
+insider_bias|C1|tbr70         0.57   1.95
+insider_bias|C2|tbr70         1.11   3.15
+insider_bias|C3|tbr70         0.53   2.02
+insider_bias|C4|tbr70         0.52   2.09
+insider_bias|p_C4_C0|tbr70    0.01   0.01
+insider_bias|p_C4_C3|tbr70    1.00   1.00
+insider_drift|C0|tir         95.42   7.35
+insider_drift|C1|tir         91.64   9.06
+insider_drift|C2|tir         95.53   7.12
+insider_drift|C3|tir         91.49   9.07
+insider_drift|C4|tir         91.22   9.61
+insider_drift|p_C4_C0|tir     0.00   0.00
+insider_drift|p_C4_C3|tir     0.01   0.01
+insider_drift|C0|tbr70        2.25   4.52
+insider_drift|C1|tbr70        0.57   2.01
+insider_drift|C2|tbr70        2.07   4.09
+insider_drift|C3|tbr70        0.45   1.83
+insider_drift|C4|tbr70        0.51   2.05
+insider_drift|p_C4_C0|tbr70   0.00   0.00
+insider_drift|p_C4_C3|tbr70   0.18   0.18
+           attack config    acc    det    dly     fa     hq     hr  far_runs
+0            none     C0    NaN    NaN    NaN  0.000  0.000  0.000     0.000
+1            none     C1    NaN    NaN    NaN  0.017  0.000  0.000     0.017
+2            none     C2    NaN    NaN    NaN  0.150  0.000  0.006     0.150
+3            none     C3    NaN    NaN    NaN  0.100  0.017  0.006     0.100
+4            none     C4    NaN    NaN    NaN  0.367  0.017  0.006     0.267
+5             fab     C0  0.789  0.000    NaN    NaN  0.000  0.000       NaN
+6             fab     C1  0.788  0.100  265.0    NaN  0.000  0.000       NaN
+7             fab     C2  0.000  1.000    0.0    NaN  0.000  0.007       NaN
+8             fab     C3  0.000  1.000    0.0    NaN  0.000  0.007       NaN
+9             fab     C4  0.000  1.000    0.0    NaN  0.000  0.006       NaN
+10         replay     C0  0.745  0.000    NaN    NaN  0.000  0.000       NaN
+11         replay     C1  0.752  0.750  120.0    NaN  0.000  0.000       NaN
+12         replay     C2  0.000  1.000    0.0    NaN  0.000  0.007       NaN
+13         replay     C3  0.000  1.000    0.0    NaN  0.000  0.007       NaN
+14         replay     C4  0.000  1.000    0.0    NaN  0.000  0.006       NaN
+15          sybil     C0  1.000  0.000    NaN    NaN  0.000  0.000       NaN
+16          sybil     C1  1.000  1.000   80.0    NaN  0.000  0.000       NaN
+17          sybil     C2  0.000  1.000    0.0    NaN  0.000  0.007       NaN
+18          sybil     C3  0.000  1.000    0.0    NaN  0.017  0.007       NaN
+19          sybil     C4  0.000  1.000    0.0    NaN  0.017  0.007       NaN
+20   insider_bias     C0    NaN  0.000    NaN    NaN  0.000  0.000       NaN
+21   insider_bias     C1    NaN  1.000    0.0    NaN  0.000  0.000       NaN
+22   insider_bias     C2    NaN  0.067  480.0    NaN  0.000  0.007       NaN
+23   insider_bias     C3    NaN  1.000    0.0    NaN  0.017  0.006       NaN
+24   insider_bias     C4    NaN  1.000    0.0    NaN  0.017  0.006       NaN
+25  insider_drift     C0    NaN  0.000    NaN    NaN  0.000  0.000       NaN
+26  insider_drift     C1    NaN  1.000   75.0    NaN  0.000  0.000       NaN
+27  insider_drift     C2    NaN  0.067  712.5    NaN  0.000  0.006       NaN
+28  insider_drift     C3    NaN  1.000   65.0    NaN  0.000  0.007       NaN
+29  insider_drift     C4    NaN  1.000   62.5    NaN  0.000  0.007       NaN
+        alarms_per_day  runs_with_alarm  honest_q
+config                                           
+C0            0.000000         0.000000  0.000000
+C1            0.016667         0.016667  0.000000
+C2            0.150000         0.150000  0.000000
+C3            0.100000         0.100000  0.016667
+C4            0.366667         0.266667  0.016667
+                     tir  tbr70  tbr54  tar180  n_alarm  insulin
+cohort     config                                               
+adolescent C0      90.24   0.00   0.00    9.76     0.00    32.00
+           C1      90.18   0.00   0.00    9.82     0.00    31.97
+           C2      90.23   0.00   0.00    9.77     0.30    31.94
+           C3      90.13   0.00   0.00    9.87     0.10    31.98
+           C4      90.12   0.00   0.00    9.88     0.50    31.99
+adult      C0      91.92   0.75   0.00    7.33     0.00    51.37
+           C1      91.97   0.75   0.00    7.28     0.00    51.40
+           C2      92.05   0.54   0.00    7.42     0.10    51.41
+           C3      91.81   0.51   0.00    7.68     0.00    51.47
+           C4      91.81   0.51   0.00    7.68     0.00    51.47
+child      C0      91.36   0.89   0.15    7.75     0.00    15.68
+           C1      91.34   0.94   0.15    7.72     0.05    15.67
+           C2      91.55   0.81   0.00    7.64     0.05    15.71
+           C3      91.70   0.89   0.10    7.40     0.20    15.71
+           C4      91.23   1.05   0.10    7.73     0.60    15.68
