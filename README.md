@@ -93,6 +93,10 @@ The citation will be updated once the paper is published.
 }
 ```
 
+## License
+
+The code is released under the [MIT License](LICENSE).
+
 ## Contact
 
 Md. Tahmid Ashraf Chowdhury, Department of Computing, Universiti Teknologi PETRONAS, Malaysia.
